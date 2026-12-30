@@ -1,4 +1,4 @@
-# unix-manager v1.3.0
+# unix-manager v1.4.0
 
 A minimal bash TUI for organizing and running shell commands from a config file.
 
